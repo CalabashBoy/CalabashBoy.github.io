@@ -1,0 +1,13 @@
+title: "Calabash 的技术博客"
+description: "分享 AI、大模型、工程实践"
+author: CalabashBoy
+theme: minima
+
+minima:
+  skin: dark
+
+header_pages:
+  - about.md
+
+social_links:
+  github: CalabashBoy
